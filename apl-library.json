@@ -1,0 +1,18 @@
+{
+  "name": "cairocffi",
+  "version": "1.0.0",
+  "title": "مكتبة cairocffi للغة APL",
+  "description": "رسوميات Cairo. كلمات عربية للغة APL تلف حزمة cairocffi.",
+  "entry": "cairocffi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cairocffi"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cairocffi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cairocffi"
+}
